@@ -1,6 +1,6 @@
 # URUS Global Competitor Landscape
 
-A competitive-intelligence dashboard for URUS (livestock genetics/ag-tech): 67 priority competitors across all 11 URUS operating companies (VAS/DairyComp+PULSE, Alta Genetics, GENEX, Genetics Australia, Jetstream Genetics, PEAK, Trans Ova Genetics, Leachman Cattle of Colorado, SCCL, AgriWebb, Vytelle), five threat vectors, and strategic recommendations.
+A competitive-intelligence dashboard for URUS (livestock genetics/ag-tech): 66 priority competitors across all 11 URUS operating companies (VAS/DairyComp+PULSE, Alta Genetics, GENEX, Genetics Australia, Jetstream Genetics, PEAK, Trans Ova Genetics, Leachman Cattle of Colorado, SCCL, AgriWebb, Vytelle), five threat vectors, and strategic recommendations.
 
 **Live dashboard:** published as a Claude Artifact (private — ask the owner for the link, or check the share menu on their published artifact).
 
