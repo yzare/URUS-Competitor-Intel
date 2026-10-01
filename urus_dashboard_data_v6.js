@@ -1,20 +1,20 @@
 /* ==============================================================
-   URUS Global Competitor Landscape - Dashboard Data (Revision 11)
+   URUS Global Competitor Landscape - Dashboard Data (Revision 12)
    ==============================================================
    GENERATED FILE - DO NOT EDIT DIRECTLY.
    Source of truth is data.json in this repo. Edit that file, then run:
      node build.js
    to regenerate this file and the publishable artifact.
    Field docs: SCHEMA.md   Revision history: CHANGELOG.md
-   Updated: September 1, 2026
+   Updated: October 1, 2026
    ============================================================== */
 
 window.COMPETITOR_DATA = {
   "meta": {
     "title": "URUS Global Competitor Landscape",
     "subtitle": "Executive dashboard, all 11 URUS operating companies",
-    "revision": "11",
-    "date": "September 1, 2026",
+    "revision": "12",
+    "date": "October 1, 2026",
     "scope": "66 priority competitors, 11 URUS brands, 5 threat vectors, 5 out-of-scope categories",
     "source_doc": "URUS_Global_Competitor_Landscape.docx"
   },
@@ -67,7 +67,7 @@ window.COMPETITOR_DATA = {
     {
       "id": "agriwebb",
       "name": "AgriWebb",
-      "focus": "Livestock farm-management software (beef + dairy); acquired by URUS, definitive agreement announced May 20, 2026, close expected Q3 2026"
+      "focus": "Livestock farm-management software (beef + dairy); acquired by URUS, definitive agreement announced May 20, 2026. The previously reported \"close expected Q3 2026\" window has now lapsed (Q3 2026 ended Sept 30, 2026) without a publicly confirmed completion announcement found (urus.com and agriwebb.com press pages were blocked by network egress this cycle) - status genuinely unclear, recommend a direct check of both companies' own news pages next cycle."
     },
     {
       "id": "vytelle",
@@ -154,7 +154,7 @@ window.COMPETITOR_DATA = {
         "vas": "P",
         "alta": "S"
       },
-      "funding": "YC S25 (Aug 2025); Daisy public beta Nov 5, 2025. Daisy free for DairyComp users.",
+      "funding": "YC S25 (Aug 2025); Daisy public beta Nov 5, 2025. Daisy free for DairyComp users. The implantable biomonitor hardware itself (not just Daisy software) is being distributed via a no-cost pilot program - free install, no upfront cost, 1-3 month no-commitment trial, installed by Nexa's partner vets/technicians [company claim, unverified] - extending the free-distribution wedge to the hardware layer, not just Daisy-on-DairyComp.",
       "scale": {
         "revenue": "Not disclosed; pre-revenue or nominal",
         "customers": "Waitlist representing ~200,000 head of cattle (trade press, 2026); beta deployments on Western US herds",
@@ -163,7 +163,7 @@ window.COMPETITOR_DATA = {
       "what": "Implantable subcutaneous ear microchip (temp, HR, SpO2, activity, GPS) and Daisy, a free AI copilot on top of DairyComp.",
       "ai": "Natural-language query and macro generation on DairyComp data. Nexa describes its foundation-model roadmap as training on the 'world's largest cattle health dataset' [company claim, not independently verified] assembled from implants plus Daisy usage data.",
       "moat": {
-        "type": "Free-distribution wedge building toward data lock-in + LLM interface control",
+        "type": "Free-distribution wedge (both hardware pilot and Daisy software) building toward data lock-in + LLM interface control",
         "switching_cost": "Low today (drop-in tool); potentially high if Daisy becomes default query interface and prompt corpus trains Nexa's foundation model",
         "vulnerability": "VAS ships native DairyComp copilot within 6 months; DairyComp TOS restricts third-party macro generation or prompt retention"
       },
@@ -199,7 +199,7 @@ window.COMPETITOR_DATA = {
       "scale": {
         "revenue": "Not disclosed (private, PE-backed)",
         "customers": "Thousands of dairies plus milk processors / co-ops across North America",
-        "growth": "Growth via acquisition (Cainthus, EFC, Mr. Milkman, Dalex); Everett agentic-AI engine unveiled April 27, 2026; divested Risk Management business to Stone Point Capital (closed Aug 24, 2026), narrowing corporate focus to software/AI/tech-enabled services."
+        "growth": "Growth via acquisition (Cainthus, EFC, Mr. Milkman, Dalex); Everett agentic-AI engine unveiled April 27, 2026; divested Risk Management business to Stone Point Capital (closed Aug 24, 2026), narrowing corporate focus to software/AI/tech-enabled services. New CEO: Rhonda Bassett-Spiers appointed effective ~Sept 10, 2026, succeeding Scott Sexton (moves to a Strategic Advisor role); Paul Crist named Chief Revenue Officer and Troy Meyers named Chief Customer Officer around the same time. Her mandate explicitly includes \"increasing the use of data, analytics, artificial intelligence and other emerging technologies\" across Ever.Ag's products, doubling down on the Everett agentic-AI push right after the Risk Management divestiture."
       },
       "what": "Unified dairy operations + supply chain + AI vision stack (Cainthus). Everett, unveiled Apr 27, 2026, has since rolled out in two more waves: livestock/animal protein (Jun 3, 2026 - Feed Allocation System, S&OP for Animal Protein, Feb-2026-launched Feedlot IQ platform) and agribusiness (Jul 20, 2026 - FieldAlytics monitoring 220M+ acres, Merchant Ag for ag retailers/co-ops).",
       "ai": "Computer vision (Cainthus), supply-chain and milk-marketing AI, data unification from milk truck to cow.",
@@ -210,7 +210,7 @@ window.COMPETITOR_DATA = {
       },
       "why": "Competes with VAS on the data-platform layer. Can bundle cow-level to commodity-level AI in a way no other vendor can. Key risk: Ever.Ag bundles commodity + Cainthus + My Dairy Dashboard into mega-dairies and displaces DairyComp on new builds. Everett's expansion into livestock/feedlot (Feedlot IQ) and grain/agribusiness (FieldAlytics, Merchant Ag) broadens overlap beyond VAS's dairy base into GENEX/Trans Ova/Leachman beef-genetics customers and AgriWebb's farm-management base.",
       "confidence": "verified",
-      "confidence_note": "PE ownership and acquisition history are well-documented; revenue undisclosed but scale is visible through processor footprint. Everett multi-wave rollout confirmed via Ever.Ag's own press releases. UPDATED Rev 11 (Sep 1, 2026): Ever.Ag sold its Risk Management business to Stone Point Capital (announced ~Aug 20, 2026, closed Aug 24, 2026), per Businesswire/Feedstuffs/Cheese Reporter/citybiz - explicitly to let Ever.Ag \"concentrate on software, AI and tech-enabled services,\" reinforcing rather than changing the competitive read in `why`.",
+      "confidence_note": "PE ownership and acquisition history are well-documented; revenue undisclosed but scale is visible through processor footprint. Everett multi-wave rollout confirmed via Ever.Ag's own press releases. UPDATED Rev 11 (Sep 1, 2026): Ever.Ag sold its Risk Management business to Stone Point Capital (announced ~Aug 20, 2026, closed Aug 24, 2026), per Businesswire/Feedstuffs/Cheese Reporter/citybiz - explicitly to let Ever.Ag \"concentrate on software, AI and tech-enabled services,\" reinforcing rather than changing the competitive read in `why`. UPDATED Rev 12 (Oct 1, 2026): new CEO/C-suite appointments sourced via Ever.Ag's own press release (ever.ag/company-news), mirrored at Yahoo Finance, AgNavigator, and citybiz.co (direct fetch blocked by network egress this cycle; relied on search-engine summaries).",
       "urls": [
         {
           "label": "ever.ag",
@@ -326,7 +326,7 @@ window.COMPETITOR_DATA = {
       },
       "why": "Blocker to URUS (VAS and Genetics Australia) growth in Oceania. Co-leads the NZ$10M CRISPR climate-smart dairy project with CRV Ambreed and AgResearch, a 3 to 5 year threat to Alta, GENEX, and Genetics Australia on climate-resilience traits.",
       "confidence": "verified",
-      "confidence_note": "Publicly traded cooperative with audited financials; CRISPR program publicly disclosed via MBIE.",
+      "confidence_note": "Publicly traded cooperative with audited financials; CRISPR program publicly disclosed via MBIE. UPDATED Rev 12 (Oct 1, 2026): LIC held its Annual Meeting (AGM) Sept 23, 2026 (hybrid, Invercargill), presenting the FY2025-26 results already reflected above (confirming they are correctly sourced), electing a new North Island board representative plus five Shareholder Reference Group reps, and outlining investment plans for the next five years (specifics not confirmed beyond headline framing - NZX announcement and LIC's own site blocked by network egress this cycle, relied on ruralnewsgroup.co.nz/tipranks.com summaries).",
       "urls": [
         {
           "label": "lic.co.nz",
@@ -396,7 +396,7 @@ window.COMPETITOR_DATA = {
       },
       "why": "Integration-first strategy mirrors VAS PULSE. Key price-point competitor in Europe and Asia.",
       "confidence": "partial",
-      "confidence_note": "User count is company-stated; revenue not disclosed.",
+      "confidence_note": "User count is company-stated; revenue not disclosed. UPDATED Rev 12 (Oct 1, 2026): reconciled the long-standing user-count discrepancy - UNIFORM-Agri's own current site consistently states \"18,000+ users\" across 60+ countries (matching this entry), while the \"1,700\" figure refers to a different, smaller product (\"UNIFORM Consultant\", the advisor/consultant-facing portal, which per the company's Mar 2026 release notes has \"almost 1,700 registered users\" and a cloud database of 12M+ animals) - not a contradiction, just two different populations. Could not trace a primary-source origin for the \"15,000\" figure seen on some third-party listing sites in the time available (search budget exhausted, uniform-agri.com direct fetch blocked); still flagged as unverified/likely-stale rather than corrected.",
       "urls": [
         {
           "label": "uniform-agri.com",
@@ -448,7 +448,7 @@ window.COMPETITOR_DATA = {
       "funding": "$20M Series A (VMG Catalyst lead) closed July 2022; prior $3.2M seed (Dynamo Ventures).",
       "scale": {
         "revenue": "Not disclosed",
-        "customers": "Co-ops and processors, North America",
+        "customers": "Co-ops and processors, North America; company states (via its own 2026 blog content) that it works with cooperatives/processors handling over 20% of U.S. milk production [company claim, unverified].",
         "growth": "Recent core platform launch; expanding tanker-logistics footprint"
       },
       "what": "Real-time dairy supply chain analytics and settlement, milk scheduling, tanker routing, component testing, payroll automation.",
@@ -508,7 +508,7 @@ window.COMPETITOR_DATA = {
     {
       "id": "breedr",
       "name": "Breedr",
-      "hq": "United Kingdom (London)",
+      "hq": "United Kingdom (London, founded 2018) / operational base reported as United States (Austin, TX) since founder/CEO Ian Wheal's 2022 relocation",
       "category": "software",
       "threat": "high",
       "brands": {
@@ -531,7 +531,7 @@ window.COMPETITOR_DATA = {
       },
       "why": "Moving from livestock management into farmer financial services. Direct competitor to DairyComp's mobile story, to Leachman's bull-and-heifer marketing channel, and a flanking threat to PEAK and Jetstream because seedstock buyers increasingly transact inside Breedr rather than through breed-association catalogues. Its new New Zealand pilot (from July 2026) is a first toehold in a market adjacent to AgriWebb, Leachman, and Genetics Australia territory. The Aug 26, 2026 Series B explicitly earmarks capital for genomic data tracking - a direct incremental encroachment on the genetics/seedstock data layer URUS brands compete on.",
       "confidence": "verified",
-      "confidence_note": "Funding publicly reported by AgFunderNews, PitchBook; investors per Crunchbase. UPDATED Rev 10 (Aug 28, 2026): $27M Series B (Aug 26, 2026) corroborated by Breedr's own blog and Axios plus AgFunderNews/Drovers/Feedstuffs/EU-Startups/TechFundingNews. Note: multiple 2026 sources describe Breedr's operational base as Austin, TX (founder relocated ~2022), which may conflict with the `hq` field's \"United Kingdom (London)\" - not independently confirmed this cycle (direct site fetch blocked), flagged for verification next cycle rather than changed now.",
+      "confidence_note": "Funding publicly reported by AgFunderNews, PitchBook; investors per Crunchbase. UPDATED Rev 10 (Aug 28, 2026): $27M Series B (Aug 26, 2026) corroborated by Breedr's own blog and Axios plus AgFunderNews/Drovers/Feedstuffs/EU-Startups/TechFundingNews. UPDATED Rev 12 (Oct 1, 2026): stronger (though still secondary-sourced) corroboration found for the Austin, TX operational base - multiple independent sources (PitchBook, Crunchbase- and Craft.co-derived address data) converge on \"1515 South Capital of Texas Highway, Suite 306, Austin, TX 78746\" and Breedr's own site has a \"/blog-us/\" section authored by Ian Wheal, consistent with a US operational base since his 2022 relocation. Still not a direct primary-source page read (breedr.co, Crunchbase, PitchBook all blocked by network egress this cycle) - `hq` updated to reflect a dual UK-founding/US-operational framing; recommend a direct-site confirmation next cycle.",
       "urls": [
         {
           "label": "breedr.co",
@@ -664,7 +664,7 @@ window.COMPETITOR_DATA = {
         "customers": "Vets, breeding advisors, and consultants across Denmark, Finland, Sweden, Netherlands, and other European markets",
         "growth": "Established advisory-tool footprint; expanding European veterinary and cooperative-advisor adoption"
       },
-      "what": "Herd-level simulation model that runs a digital twin of every cow in a specific dairy herd over a 10-year horizon in weekly steps, replicated 100 times for statistical validity. Scope covers breeding, reproduction, feeding, health, production, and barn-facility decisions.",
+      "what": "Herd-level simulation model that runs a digital twin of every cow in a specific dairy herd over a 10-year horizon in weekly steps, replicated 100 times for statistical validity. Scope covers breeding, reproduction, feeding, health, production, and barn-facility decisions. Expanding into SimGoat and SimSheep, EIP (EU European Innovation Partnership)-co-funded decision-support tools for goat/sheep producers, developed with the Dutch Sheep and Goat Breeders Association (Nederlandse Schapen- en Geitenfokkers Organisatie) and the Goat Improvement Company; first farmer testing beginning in 2026.",
       "ai": "Stochastic simulation + economic scenario modeling; not ML-driven today but the closest commercial analog to a full dairy-cow digital twin.",
       "moat": {
         "type": "Academic research heritage + Nordic veterinary and advisor channel + validated multi-decade simulation model",
@@ -673,7 +673,7 @@ window.COMPETITOR_DATA = {
       },
       "why": "Most defensible commercial 'digital twin' in dairy today. Does not sell semen or hardware, so not head-to-head with Alta/GENEX, but shapes bull and management choices at the advisor layer, which is URUS's sales channel. As the digital-twin category solidifies 2025 to 2028, SimHerd is the reference implementation European competitors will point to and a credible M&A target for URUS to own the decision-layer narrative.",
       "confidence": "verified",
-      "confidence_note": "University heritage, product scope, and European advisor adoption documented via Aarhus University and SimHerd corporate site.",
+      "confidence_note": "University heritage, product scope, and European advisor adoption documented via Aarhus University and SimHerd corporate site. UPDATED Rev 12 (Oct 1, 2026): SimGoat/SimSheep expansion confirmed via SimHerd's own site (simherd.com/en/simherd-expands-to-goats-and-sheep/) - a primary source, though direct fetch was blocked this cycle (relied on search-index synthesis); exact announcement date not pinned down beyond \"2026.\"",
       "urls": [
         {
           "label": "simherd.com",
@@ -738,7 +738,7 @@ window.COMPETITOR_DATA = {
         "customers": "Global dairy footprint; large rotary and VMS install base",
         "growth": "Order intake recovered H2 2024 driven by European automated milking and US large rotaries"
       },
-      "what": "DelPro FarmManager, VMS V300/V310 robotic, Herd Navigator inline milk analyzer, 3D-camera BCS.",
+      "what": "DelPro FarmManager, VMS V300/V310 robotic, Herd Navigator inline milk analyzer, 3D-camera BCS. Two new analytics/dealer-tooling additions since Sep 1, 2026: \"Milk Solids Analysis\" added to the BioSensors portfolio for the VMS V300 series (Sept 11, 2026, automatically measuring fat/protein/lactose during milking), and \"DeLaval Plus\" (Sept 22, 2026), a new US digital platform/dealer portal giving farmers and dealers Milking Efficiency, cow Adaptability assessment, Alerts Monitoring, Milking Hygiene Analysis, Vacuum Analysis, and VMS Analysis insights.",
       "ai": "Biomodel suite, Mastitis Detection Index, BCS via 3D mapping, automatic ration calc, VMS InControl Plus AI teat handling.",
       "moat": {
         "type": "Hardware lock-in + Tetra Laval parent balance sheet",
@@ -747,7 +747,7 @@ window.COMPETITOR_DATA = {
       },
       "why": "#2 global vendor. Strong in parlor and robotic. DelPro + Herd Navigator + 3D BCS is a credible AI stack but has not announced an LLM / copilot layer.",
       "confidence": "verified",
-      "confidence_note": "Tetra Laval annual report discloses DeLaval revenue and segment performance.",
+      "confidence_note": "Tetra Laval annual report discloses DeLaval revenue and segment performance. UPDATED Rev 12 (Oct 1, 2026): Milk Solids Analysis and DeLaval Plus sourced via morningagclips.com and dairybusiness.com; these are analytics/dealer-tooling additions, not an LLM/copilot layer, so the `why` field's note that DeLaval \"has not announced an LLM/copilot layer\" still holds.",
       "urls": [
         {
           "label": "delaval.com",
@@ -816,7 +816,7 @@ window.COMPETITOR_DATA = {
         "customers": "Large commercial herds in Russia, China, LATAM, US mega-dairies",
         "growth": "Continued expansion in large-herd commercial segment"
       },
-      "what": "AfiFarm 5.3, Afi2Go Pro, AfiTag II pedometers, AfiCollar, AfiLab inline milk, AfiAct II, parlor automation.",
+      "what": "AfiFarm 5.3, Afi2Go Pro, AfiTag II pedometers, AfiCollar, AfiLab inline milk, AfiAct II, parlor automation. Also launched a \"Feed Efficiency Service\" (Mar 2026, predates the Sep 1, 2026 anchor but not previously reflected) helping farmers reduce feed costs and cut methane emissions.",
       "ai": "Automated mastitis, NEB, digestive, anestrus detection. Per-cow insemination windows.",
       "moat": {
         "type": "Vertically integrated hardware + software stack + large-herd expertise",
@@ -935,8 +935,8 @@ window.COMPETITOR_DATA = {
         "customers": "2M+ cows monitored in the US, milestone reached August 19, 2025 (took 4 years to go from 1M to 2M after 13 years to reach the first 1M)",
         "growth": "Animal Health cited as a key growth driver alongside oncology in Q1 2026 Merck earnings; Vence virtual fencing adjacency"
       },
-      "what": "SenseHub Dairy: unified brand for SCR Heatime + Allflex DataFlow + eSense ear tags + neck collars. 2M+ US cows monitored.",
-      "ai": "Heat detection, fresh cow report, distress alerts, rumination, calf monitoring.",
+      "what": "SenseHub Dairy: unified brand for SCR Heatime + Allflex DataFlow + eSense ear tags + neck collars. 2M+ US cows monitored. Sept 29, 2026: Merck Animal Health expanded SenseHub Dairy Youngstock (calf monitoring, first launched 2024 for bottle-fed calves only) to also support bucket-fed preweaned calves on the same ear-tag/software/LED-light hardware, and launched \"SenseHub Insights,\" a new herd-level management dashboard for trend monitoring/decision-making.",
+      "ai": "Heat detection, fresh cow report, distress alerts, rumination, calf monitoring. Youngstock monitoring now extends to bucket-fed calves alongside bottle-fed; SenseHub Insights adds herd-level analytics on top of individual-animal alerts.",
       "moat": {
         "type": "Merck Animal Health distribution + vet channel + global ID/traceability standard",
         "switching_cost": "Very high (ear tag physical replacement + DataFlow integration)",
@@ -944,7 +944,7 @@ window.COMPETITOR_DATA = {
       },
       "why": "Single largest competitor to Alta COW WATCH in North America. Owned by Merck. Deep distribution via Merck Animal Health vets.",
       "confidence": "verified",
-      "confidence_note": "Merck public filings; customer scale publicly reported. UPDATED Rev 8 (Aug 12, 2026): Q2 2026 Merck results (Aug 4, 2026) confirm continued Livestock segment growth; SenseHub/Allflex still not broken out separately.",
+      "confidence_note": "Merck public filings; customer scale publicly reported. UPDATED Rev 8 (Aug 12, 2026): Q2 2026 Merck results (Aug 4, 2026) confirm continued Livestock segment growth; SenseHub/Allflex still not broken out separately. UPDATED Rev 12 (Oct 1, 2026): bucket-fed youngstock support and SenseHub Insights sourced via Merck Animal Health's own newsroom (Sept 29, 2026) and corroborated by Feedstuffs/National Beef Wire. A cited 63% calf-mortality reduction and 56 min/day labor-savings figure is a company-cited study result [company claim, unverified pending primary citation check]. Q3 2026 Merck earnings (scheduled Oct 29, 2026) not yet available.",
       "urls": [
         {
           "label": "allflex.global",
@@ -1042,7 +1042,7 @@ window.COMPETITOR_DATA = {
         "customers": "EU + US premium segment",
         "growth": "HPAI study (MSU + Journal of Dairy Science 2025) driving US adoption"
       },
-      "what": "Intraruminal bolus, TruTemp inner body temperature, pH bolus, smaXtec Cloud, TruAdvice mobile app.",
+      "what": "Intraruminal bolus, TruTemp inner body temperature, pH bolus, smaXtec Cloud, TruAdvice mobile app. Won a EuroTier 2026 Innovation Award Gold Medal and the DLG Animal Welfare Award 2026 (jointly with barn-automation company Lock GmbH) for \"SmartCalving\": combines smaXtec's bolus-based early calving detection with Lock's automated barn-environment control, so barn conditions (ventilation/climate) adjust automatically as calving approaches - smaXtec's first move from pure sensing into actuation/barn-automation integration. Announced ahead of EuroTier 2026 (Hannover, Nov 2026); not yet exhibited/shipped as of Oct 1, 2026.",
       "ai": "TruAdvice generates probability-scored disease indications (mastitis, metritis, ketosis). 15-hour calving alert. MSU study in Journal of Dairy Science shows bolus detects HPAI fever up to 7 days pre-symptomatic.",
       "moat": {
         "type": "Only bolus-at-scale + unique disease-prediction accuracy + published research",
@@ -1051,7 +1051,7 @@ window.COMPETITOR_DATA = {
       },
       "why": "Only bolus-based player at scale. Unique disease-prediction accuracy. HPAI early-detection capability is a material differentiator given US H5N1 outbreak in dairy.",
       "confidence": "verified",
-      "confidence_note": "Peer-reviewed HPAI study (Michigan State University, Journal of Dairy Science) supports the 7-day claim.",
+      "confidence_note": "Peer-reviewed HPAI study (Michigan State University, Journal of Dairy Science) supports the 7-day claim. UPDATED Rev 12 (Oct 1, 2026): SmartCalving/Lock GmbH partnership sourced via millingandgrain.com and milchpraxis.com (DLG awards coverage).",
       "urls": [
         {
           "label": "smaxtec.com",
@@ -1066,13 +1066,13 @@ window.COMPETITOR_DATA = {
     {
       "id": "moonsyst",
       "name": "Moonsyst (Smart Rumen Monitoring)",
-      "hq": "Hungary",
+      "hq": "Hungary (Moonsyst Zrt, Bicske - R&D/origin, founded 2014) + Ireland (Moonsyst International Ltd / Agri IoT Ltd, Cork - commercial arm since Nov 2020 / Feb 2022)",
       "category": "wearables",
       "threat": "low",
       "brands": {
         "alta": "S"
       },
-      "funding": "Private, Hungary. CE marked; approved by Veterinary University of Hungary.",
+      "funding": "Private, Hungary. CE marked; approved by Veterinary University of Hungary. Irish commercial arm backed in part by Enterprise Ireland and the AgTechUCD Innovation Centre (per Farmers Journal/UCD coverage of a Feb 2024 AgTechUCD accelerator win).",
       "scale": {
         "revenue": "Not disclosed",
         "customers": "European early commercial + export",
@@ -1087,7 +1087,7 @@ window.COMPETITOR_DATA = {
       },
       "why": "Direct analog to smaXtec at smaller scale; validates that bolus-plus-digital-twin is replicable. Not a primary threat at URUS scale today, but belongs on the dashboard because price undercutting of a smaXtec-style product narrows premium-monitoring margins Alta COW WATCH competes with.",
       "confidence": "partial",
-      "confidence_note": "Product and CE approval documented; commercial scale modest.",
+      "confidence_note": "Product and CE approval documented; commercial scale modest. UPDATED Rev 12 (Oct 1, 2026): two-entity structure (Hungary R&D + Ireland commercial arm) corroborated across Crunchbase, a dated (2022-03-24) Oireachtas parliamentary submission signed by Desmond Savage as \"Co-Founder and Chairman, Moonsyst International Ltd,\" and Southern Star - core facts corroborated across multiple independent sources though exact restructuring dates rely on search-index snippets (direct fetch blocked this cycle).",
       "urls": [
         {
           "label": "moonsyst.com",
@@ -1208,9 +1208,9 @@ window.COMPETITOR_DATA = {
       "scale": {
         "revenue": "Not disclosed",
         "customers": "DFA-member pilots + early commercial",
-        "growth": "Inline optical milk sensor category is early-stage commercial"
+        "growth": "Inline optical milk sensor category is early-stage commercial Selected (Jun 2026) for THRIVE Canada Accelerator V (SVG Ventures/Farm Credit Canada-backed late-seed-to-Series-A program); as of ~Apr 2026 reported at ~12 employees across 3 continents (North America, Africa, Europe)."
       },
-      "what": "Inline optical milk sensor (fat, protein, SCC, progesterone, antibiotics).",
+      "what": "Inline optical milk sensor (fat, protein, SCC, progesterone, antibiotics), marketed under named product lines: SomaSENTINEL (TM) (SCC-based herd ranking/mastitis risk shortlist), SomaRECON (TM) (post-AI milk monitoring for early fetal-loss/reproduction risk), and SomaELEVATE (TM) (nutrition module, Energy Corrected Milk scoring).",
       "ai": "Deep learning interprets light-scatter signatures of milk at every milking.",
       "moat": {
         "type": "Inline milk AI + DFA investor relationship",
@@ -1219,7 +1219,7 @@ window.COMPETITOR_DATA = {
       },
       "why": "Differentiated on inline milk AI, a gap VAS does not own. M&A target for URUS milk-AI positioning.",
       "confidence": "partial",
-      "confidence_note": "Product and investor relationships public; commercial scale undisclosed.",
+      "confidence_note": "Product and investor relationships public; commercial scale undisclosed. UPDATED Rev 12 (Oct 1, 2026): the open CEO-transition lead (Bethany Deshpande -> David Blyth) remains UNRESOLVED by any primary source - circumstantial evidence is slightly stronger this cycle (a ZoomInfo contact record shows a \"David Blyth\" with a company email, independent of a prior unreliable \"three co-CEOs\" aggregator framing), but no company statement, LinkedIn render, or press release confirms a CEO change. Keep as an open flag, do not treat as fact.",
       "urls": [
         {
           "label": "somadetect.com",
@@ -1237,7 +1237,7 @@ window.COMPETITOR_DATA = {
         "alta": "S",
         "vas": "S"
       },
-      "funding": "$1.3M total raised (Techstars, MIT Media Lab E14 fund, others). Founded 2017.",
+      "funding": "Reported total raised ranges $480K-$1.55M across third-party trackers (Crunchbase/Tracxn/CBInsights-style aggregators are inconsistent; none independently confirmed) - treat the prior \"$1.3M total\" figure as approximate, not precise. Backers reported include Techstars, MIT Media Lab E14 fund, others. Founded 2017.",
       "scale": {
         "revenue": "Pre-commercial / early-stage",
         "customers": "Pilot-stage deployments",
@@ -1250,9 +1250,9 @@ window.COMPETITOR_DATA = {
         "switching_cost": "Low (handheld variant easy to try and drop)",
         "vulnerability": "DeLaval Herd Navigator and SomaDetect own inline; Labby struggles to scale without strategic partner"
       },
-      "why": "Referenced in URUS recommendations (Section 9.2, 9.5) as a potential acquisition or partnership target for inline milk AI. Adding as a full entry because URUS M&A evaluation is active.",
+      "why": "Referenced in URUS recommendations (Section 9.2, 9.5) as a potential acquisition or partnership target for inline milk AI. Adding as a full entry because URUS M&A evaluation is active. CEO/co-founder is Julia Somerdin (MIT-affiliated, 20+ yrs deep-tech/IoT background), co-founded with Anshuman Das (former MIT Media Lab postdoc). Named national runner-up (winning $25,000) in the 2025 American Farm Bureau Federation \"Ag Innovation Challenge.\" Also reported to have been awarded an NSF SBIR Phase II grant (per Luminate.org, ~2025, amount/date not independently confirmed).",
       "confidence": "partial",
-      "confidence_note": "MIT / Techstars profile and product verified; commercial traction modest.",
+      "confidence_note": "MIT / Techstars profile and product verified; commercial traction modest. UPDATED Rev 12 (Oct 1, 2026): leadership and award facts sourced via Luminate.org, AFBF/Oklahoma Farm Report coverage, and TheOrg/Crunchbase person profiles (direct fetch blocked this cycle, relying on search-index summaries) - recommend primary-source confirmation next cycle. Reconfirmed (not new): the \"~$10M funding round\" claim traced to an unrelated Syrian company also named \"Labby\" remains correctly excluded from this entry.",
       "urls": [
         {
           "label": "labbyinc.com",
@@ -1362,7 +1362,7 @@ window.COMPETITOR_DATA = {
       "scale": {
         "revenue": "Not disclosed",
         "customers": "200,000+ collars sold globally as of early 2026 (up from 150,000+ in Jan 2025); 10,000+ customers (up from 8,000+); expanded to Sweden (6th market); passed 100 employees across six countries. Average customer has <10 collars; largest herds 150 sheep or 50 dairy cows.",
-        "growth": "Launched collar-to-collar Bluetooth Low Energy connectivity Sept 2025 for remote-area expansion; launched HerdNet (local Bluetooth network letting collars run a full grazing season without a battery change); heat-detection (breeding-window) feature in development; Jeffrey Glasson appointed Chief Product and Technology Officer to lead scale-up"
+        "growth": "Launched collar-to-collar Bluetooth Low Energy connectivity Sept 2025 for remote-area expansion; launched HerdNet (local Bluetooth network letting collars run a full grazing season without a battery change); heat-detection (breeding-window) feature in development; Jeffrey Glasson appointed Chief Product and Technology Officer to lead scale-up Launched the N3 cattle collar (~Sept 2, 2026), positioned as the foundation of a \"precision livestock management platform\" (containment + herd health + land management in one system); company claims (tag as unverified if quoted verbatim) include triple-layer connectivity (cellular + satellite + HerdNet collar-to-collar mesh) for no-cell-coverage areas, 5x more durable than its predecessor, a 10-year warranty, and a \"99.7% containment rate\" track record [company claim, unverified]."
       },
       "what": "World's first commercial virtual fencing collar system for cattle, sheep, and goats. GPS + mobile-network communication; audio warnings escalating to light electrical pulse.",
       "ai": "Behavior-aware virtual-fence boundary management; animal learning curve modeling.",
@@ -1399,7 +1399,7 @@ window.COMPETITOR_DATA = {
       "funding": "Gallagher Group (private, NZ). Acquired the eShepherd product from Agersens (CSIRO spinout) 2021.",
       "scale": {
         "revenue": "Rolled into Gallagher Group (private family-owned, ~NZ$400M+ global revenue)",
-        "customers": "Adopted across QLD, WA, SA; legal NSW (2024) and VIC (Dec 2024); commercially available in Victoria as of July 2026 (5th Australian state/territory to approve); ~46% of all Australian eShepherd inquiries currently coming from NSW producers ahead of expected NSW approval",
+        "customers": "Adopted across QLD, WA, SA; VIC (Dec 2024); NSW legalized virtual fencing Dec 2025 (not 2024 as previously stated here) and remains in trial phase as of Sept 2026, not yet full commercial rollout; commercially available in Victoria as of July 2026 (5th Australian state/territory to approve); ~46% of all Australian eShepherd inquiries currently coming from NSW producers ahead of expected NSW approval",
         "growth": "Regulatory approvals expanding across Australian states; Victoria commercial launch (Jul 2026) positioned around one-time-purchase ('ownership, not subscription') pricing versus subscription-based rivals; national Animal Welfare Taskforce virtual-fencing best-practice guide in progress"
       },
       "what": "Purpose-built virtual fencing for extensive grazing systems and tough terrain. GPS-enabled, solar-powered neckbands; web-app boundary management.",
@@ -1411,7 +1411,7 @@ window.COMPETITOR_DATA = {
       },
       "why": "Direct Genetics Australia concern: eShepherd is the default extensive-beef virtual-fencing story in ANZ, bundled inside a Gallagher dealer network URUS does not control. Adjacent to Leachman on pasture-based US beef operations.",
       "confidence": "verified",
-      "confidence_note": "Gallagher acquisition, regulatory approvals, and deployment regions publicly documented.",
+      "confidence_note": "Gallagher acquisition, regulatory approvals, and deployment regions publicly documented. UPDATED Rev 12 (Oct 1, 2026): corrected an internal inconsistency - NSW virtual-fencing legalization took effect Dec 2025 (NSW DPI, ABC News), not 2024; NSW is still at trial stage (Charles Sturt Univ. + Univ. of Adelaide + MLA + Gallagher eShepherd trial, reported Sept 2026), consistent with the entry's \"ahead of expected NSW approval\" framing for commercial rollout.",
       "urls": [
         {
           "label": "eShepherd Gallagher",
@@ -1544,9 +1544,9 @@ window.COMPETITOR_DATA = {
       },
       "funding": "Public (Genus plc; LSE: GNS). #1 global bovine genetics brand by revenue.",
       "scale": {
-        "revenue": "Genus plc £672.8M FY2025 consolidated (ABS + PIC porcine); ABS-only not separately disclosed. ABS ~9% global bovine genetics share. H1 FY2026 (six months to 31 Dec 2025, reported ~Feb 2026): ABS revenue down ~2%, but ABS adjusted operating profit incl. joint ventures up 18% (margin +1.2pts constant currency) on cost/mix gains. Genus raised FY2026 guidance to ~£98M adjusted PBT; FY2026 full results due Sept 10, 2026.",
+        "revenue": "Genus plc FY2026 (year ended 30 Jun 2026) results, released Sept 10, 2026: Group revenue £658.1M (-2% actual currency, mainly reflecting deconsolidation of PIC China into a JV with Beijing Capital Agribusiness & Foods Group); adjusted PBT £100.2M (+35% YoY); adjusted EPS 110.3p (+35%); FCF £62M at 94% conversion; £60M share buyback launched. ABS segment: revenue ~£300M, down ~2% in constant currency (soft milk pricing/sexed-semen demand); ABS-only not separately disclosed beyond this.",
         "customers": "World-leading bovine genetics; #1 by volume.",
-        "growth": "ABS revenue broadly flat; IntelliGen sexed-semen is the growth line. Margin expansion via cost/efficiency programs offsetting softer global dairy pricing/demand and continued China restrictions on U.S. bovine genetic imports."
+        "growth": "ABS volume +1%, sexed-semen volume +2% to 8.8M units; ABS adjusted operating profit £22.9M, up 17% YoY, margin 7.5% (+130bps) via Genus's Value Acceleration Programme cost/efficiency gains; management targets \"medium-term double-digit\" ABS operating margins. FY2027 group guidance: moderate profit growth."
       },
       "what": "ABS Genetics Management System, NuEra Genetics, sexed + Beef-on-Dairy semen, Real-Time breeding advisory, IDA via Connecterra partnership.",
       "ai": "Partnership with Connecterra deploys IDA AI across US dairies. Real-Time genomics advisory.",
@@ -1557,7 +1557,7 @@ window.COMPETITOR_DATA = {
       },
       "why": "Direct competitor to Alta / GENEX. Using Connecterra / Datamars IDA as their AI on-farm platform, a shot across URUS's bow.",
       "confidence": "verified",
-      "confidence_note": "Genus plc publicly traded; ABS financial disclosure at parent level.",
+      "confidence_note": "Genus plc publicly traded; ABS financial disclosure at parent level. UPDATED Rev 12 (Oct 1, 2026): FY2026 final results (released Sept 10, 2026) replace the prior Jul 14, 2026 trading-update figures; sourced via Investing.com/DirectorsTalk/Pulse2 secondary corroboration of the same RNS/earnings call (primary genusplc.com/RNS access blocked by network egress this cycle) - recommend confirming directly against genusplc.com once reachable.",
       "urls": [
         {
           "label": "absglobal.com",
@@ -1734,7 +1734,7 @@ window.COMPETITOR_DATA = {
       },
       "why": "Animal health giant with deep vet distribution. Partners with CentralStar, Holstein Canada, Lactanet. Competes with URUS on the 'predictive health genomics' axis. Its pending $160M acquisition of Neogen's genomics business consolidates two genomic-testing rivals into one stronger competitor. UPDATED Rev 7: the deal is now facing active antitrust opposition - Australia's ACCC referred it to a Phase 2 in-depth review (~Jul 22-23, 2026), citing that it combines the two largest cattle genomic-testing suppliers with limited alternatives and high entry barriers; New Zealand's Commerce Commission issued a Statement of Issues (~Jul 2026) preliminarily finding the deal would likely substantially lessen competition in beef-cattle genomic testing, with a decision now expected ~Sept 15, 2026. The deal has NOT closed and completion timing is now genuinely uncertain, superseding the prior 'no material slippage' assessment. UPDATED Rev 11 (Sep 1, 2026): the ACCC's Phase 2 review (referred Jul 17, 2026) has a determination now due by Nov 27, 2026 per the ACCC's own merger register; Neogen's FY2026 10-K frames the target close as \"by the end of the first half of fiscal year 2027\" (~Nov 2026) rather than the previously assumed H2 calendar-2026 window.",
       "confidence": "verified",
-      "confidence_note": "Publicly traded with detailed segment reporting. UPDATED Rev 7: the Neogen genomics acquisition is now under active antitrust review in Australia and New Zealand (see `why`) - verified via ACCC and NZ Commerce Commission regulator statements, not yet a completed deal. A shareholder securities-fraud suit concerns Companion Animal product disclosures, not the genomics/livestock segment, so it doesn't affect confidence in this genomics-competitor assessment but is a company-level risk worth tracking. UPDATED Rev 8 (Aug 12, 2026): Q2 2026 earnings (Aug 6, 2026) cut FY2026 revenue and EPS guidance on Companion Animal softness - a company-wide financial pressure, not specific to the genomics/livestock segment. On the same Aug 6 earnings call Zoetis reaffirmed the Neogen genomics deal remains \"on track\" for a H2 2026 close; the Australia (ACCC Phase 2) and New Zealand (Commerce Commission, decision expected ~Sept 15, 2026) antitrust reviews are unchanged and still pending. UPDATED Rev 10 (Aug 28, 2026): Zoetis announced (Aug 6, 2026) Jay Saccaro as EVP, Chief Financial Officer and Chief Operating Officer (newly created combined role), effective Aug 17, 2026; outgoing CFO Wetteny Joseph moves to an advisory role - a company-level leadership change, not specific to the genomics/livestock segment. Deal-status check this cycle: neither ACCC (still Phase 2, submissions closed Jul 31, 2026, up to 90 business days to decide) nor NZ Commerce Commission (cross-submissions closed Aug 18, 2026, decision still targeted ~Sept 15, 2026) has issued a decision; deal remains neither closed nor abandoned. UPDATED Rev 11 (Sep 1, 2026): ACCC's merger register now lists a Phase 2 determination due date of Nov 27, 2026 (sourced via secondary corroboration of the ACCC's own release; direct accc.gov.au fetch blocked by network egress). NZ Commerce Commission decision remains targeted ~Sept 15, 2026, unchanged. Zoetis has told MLex it disagrees the deal would lessen competition and intends to \"work cooperatively\" with the ACCC.",
+      "confidence_note": "Publicly traded with detailed segment reporting. UPDATED Rev 7: the Neogen genomics acquisition is now under active antitrust review in Australia and New Zealand (see `why`) - verified via ACCC and NZ Commerce Commission regulator statements, not yet a completed deal. A shareholder securities-fraud suit concerns Companion Animal product disclosures, not the genomics/livestock segment, so it doesn't affect confidence in this genomics-competitor assessment but is a company-level risk worth tracking. UPDATED Rev 8 (Aug 12, 2026): Q2 2026 earnings (Aug 6, 2026) cut FY2026 revenue and EPS guidance on Companion Animal softness - a company-wide financial pressure, not specific to the genomics/livestock segment. On the same Aug 6 earnings call Zoetis reaffirmed the Neogen genomics deal remains \"on track\" for a H2 2026 close; the Australia (ACCC Phase 2) and New Zealand (Commerce Commission, decision expected ~Sept 15, 2026) antitrust reviews are unchanged and still pending. UPDATED Rev 10 (Aug 28, 2026): Zoetis announced (Aug 6, 2026) Jay Saccaro as EVP, Chief Financial Officer and Chief Operating Officer (newly created combined role), effective Aug 17, 2026; outgoing CFO Wetteny Joseph moves to an advisory role - a company-level leadership change, not specific to the genomics/livestock segment. Deal-status check this cycle: neither ACCC (still Phase 2, submissions closed Jul 31, 2026, up to 90 business days to decide) nor NZ Commerce Commission (cross-submissions closed Aug 18, 2026, decision still targeted ~Sept 15, 2026) has issued a decision; deal remains neither closed nor abandoned. UPDATED Rev 11 (Sep 1, 2026): ACCC's merger register now lists a Phase 2 determination due date of Nov 27, 2026 (sourced via secondary corroboration of the ACCC's own release; direct accc.gov.au fetch blocked by network egress). NZ Commerce Commission decision remains targeted ~Sept 15, 2026, unchanged. Zoetis has told MLex it disagrees the deal would lessen competition and intends to \"work cooperatively\" with the ACCC. UPDATED Rev 12 (Oct 1, 2026): the NZ Commerce Commission's ~Sept 15, 2026 target decision date has now passed with no public decision (clearance, decline, or further extension) located anywhere in trade press, MLex, Scoop, or company-filing summaries as of Oct 1, 2026; direct comcom.govt.nz access was blocked by network egress this cycle. Status is genuinely unclear (quietly cleared, further extended, or still pending) - recommend direct verification next cycle. ACCC Phase 2 review remains unchanged, determination still due Nov 27, 2026. No Q3 2026 Zoetis earnings yet (expected early-mid Nov); no new leadership news since the Aug 2026 Saccaro CFO/COO appointment.",
       "urls": [
         {
           "label": "zoetis.com",
@@ -1815,9 +1815,9 @@ window.COMPETITOR_DATA = {
         "switching_cost": "Medium (cooperative membership)",
         "vulnerability": "ABS Global gains US volume share; Alta wins on index differentiation"
       },
-      "why": "Channel competitor to Alta in the US. Also the distribution backbone for CowManager AND SimVitro beef IVF, a double-pincer. On Jan 5, 2026, Select Sires announced a leadership realignment (Ron Schuller to Chief Strategy Officer) explicitly framed around leading merged operations and a unified organizational/marketing structure between Select Sires and World Wide Sires; no further public detail on final structure or timing had surfaced through July 2026.",
+      "why": "Channel competitor to Alta in the US. Also the distribution backbone for CowManager AND SimVitro beef IVF, a double-pincer. On Jan 5, 2026, Select Sires announced a leadership realignment (Ron Schuller to Chief Strategy Officer) explicitly framed around leading merged operations and a unified organizational/marketing structure between Select Sires and World Wide Sires; no further public detail on final structure or timing had surfaced through July 2026. Separately, effective Oct 1, 2026, four regional member cooperatives (All West/Select Sires, COBA/Select Sires, Select Sires MidAmerica, Minnesota/Select Sires) merged into a single new cooperative, \"Select Sires Member Cooperative,\" serving 25 US states plus Mexico; Chris Sigurdson (formerly GM of COBA/Select Sires and Minnesota/Select Sires) was named CEO, with HQ in Columbus, OH and a joint operations office in Logan, UT. This consolidates US domestic distribution scale, separate from the still-unresolved Select Sires/WWS international unification push and the still-unconfirmed (trade-press-only) DOJ review of a revived Inguran/STgenetics combination.",
       "confidence": "verified",
-      "confidence_note": "Cooperative structure well-documented; CowManager and SimVitro distribution publicly announced. Jan 2026 Select Sires/WWS merger-push announcement confirmed via Select Sires' own site and Feedstuffs.",
+      "confidence_note": "Cooperative structure well-documented; CowManager and SimVitro distribution publicly announced. Jan 2026 Select Sires/WWS merger-push announcement confirmed via Select Sires' own site and Feedstuffs. UPDATED Rev 12 (Oct 1, 2026): the four-cooperative merger into \"Select Sires Member Cooperative\" (effective Oct 1, 2026) is reported via Farm and Dairy, Brownfield Ag News, and Cowsmo, corroborated by the new entity's own site (ssmcoop.com) - all via search-result summaries, direct fetch blocked by network egress this cycle; recommend direct verification next cycle. The DOJ/Inguran-STgenetics merger-review thread remains unconfirmed by any primary source (DOJ release, consent decree, or company statement) despite repeated trade-press claims it is \"nearing a decision.\"",
       "urls": [
         {
           "label": "selectsires.com",
@@ -1910,7 +1910,7 @@ window.COMPETITOR_DATA = {
       "scale": {
         "revenue": "Not disclosed",
         "customers": "Small-to-mid cow-calf operations; MedIrAlis Australia licensing deal",
-        "growth": "ANZ expansion via MedIrAlis licensing"
+        "growth": "ANZ expansion via MedIrAlis licensing; also Zimbabwe/sub-Saharan Africa expansion via a Feb 16, 2026 partnership with Kraal-Gen Analytics, integrating AgBoost's AI-powered livestock-genetics/herd-analytics platform into Kraal-Gen's advisory services [company-reported, via igrownews.com - predates the Sep 1, 2026 anchor but not previously reflected]."
       },
       "what": "Web-based genetic management for livestock: interactive pedigree and sire link, DNA testing, genetic analysis, breeding suggestion calculator.",
       "ai": "ML mating and genomic-prediction engine across millions of individual cow records. MedIrAlis Australia licensing deal for ANZ.",
@@ -1919,7 +1919,7 @@ window.COMPETITOR_DATA = {
         "switching_cost": "Low",
         "vulnerability": "Feanix further undercuts; Neogen Igenity tier saturates mid-market"
       },
-      "why": "Affordable DNA-plus-software bundle for herds where $20-per-test full CLARIFIDE is cost-prohibitive. MedIrAlis deal signals ANZ expansion directly competing with Genetics Australia's producer base.",
+      "why": "Affordable DNA-plus-software bundle for herds where $20-per-test full CLARIFIDE is cost-prohibitive. MedIrAlis deal signals ANZ expansion directly competing with Genetics Australia's producer base. Also expanding into Africa (Zimbabwe) via the Feb 2026 Kraal-Gen Analytics partnership, broadening its low-cost footprint beyond North America/ANZ.",
       "confidence": "partial",
       "confidence_note": "Angel round and MedIrAlis deal publicly reported; scale metrics private.",
       "urls": [
@@ -1980,7 +1980,7 @@ window.COMPETITOR_DATA = {
         "genetics_aus": "P",
         "vytelle": "P"
       },
-      "funding": "~A$18M seed round (first close A$10M Oct 2025, second close +A$8M Nov 2025) plus $18M+ in R&D grants (Gates Foundation, MLA, government). Embryo transfer device planned Oct 2026. Plus A$2 million from the Queensland Government (~Aug 11, 2026) via the state's new A$30M 'Sowing the Seeds of Farming Innovation Fund' - the first investment announced under that program.",
+      "funding": "~A$18M seed round (first close A$10M Oct 2025, second close +A$8M Nov 2025) plus $18M+ in R&D grants (Gates Foundation, MLA, government). Embryo transfer device, now named \"Nbryo Pro\" - an embryo-transfer gun designed to standardize embryo placement and let AI technicians (not just vets) perform transfers - is in field testing as of Sept 2026, with encouraging results reported [trade-press sourced - Stock Journal/Queensland Country Life/Stock & Land/Farm Weekly, ~mid-Sept 2026; not yet a primary Nbryo release]. Plus A$2 million from the Queensland Government (~Aug 11, 2026) via the state's new A$30M 'Sowing the Seeds of Farming Innovation Fund' - the first investment announced under that program.",
       "scale": {
         "revenue": "Early commercial",
         "customers": "ANZ IVF; global ambitions",
@@ -2065,7 +2065,7 @@ window.COMPETITOR_DATA = {
       "scale": {
         "revenue": "Not disclosed",
         "customers": "Accredited partner centers across North America",
-        "growth": "Reverse semen-sorting US clients since 2015; recent international licensee expansion - Blue Box Lab launch in Australia (Semex Australia, Bacchus Marsh VIC, 2025), new licensees in Spain/Portugal and Japan (Feb 2026), and a new Netherlands IVF partner (Diamond Genetics, announced Feb 5, 2026, via Semex/EastGen newsroom)."
+        "growth": "Reverse semen-sorting US clients since 2015; recent international licensee expansion - Blue Box Lab launch in Australia (Semex Australia, Bacchus Marsh VIC, 2025), new licensees in Spain/Portugal and Japan (Feb 2026), and a new Netherlands IVF partner (Diamond Genetics, announced Feb 5, 2026, via Semex/EastGen newsroom). Also operates a US Southwest OPU/IVF satellite lab at Arizona Dairy Company (Gila Bend, AZ), opened per Semex/EastGen's own newsroom (~May 2025) - predates the Sep 1, 2026 anchor but not previously reflected here."
       },
       "what": "Boviteq IVF laboratory network, OPU collection through accredited partner centers, reverse semen-sorting (US clients since 2015), embryo transfer.",
       "ai": "Standard IVF protocols with reverse-sort sex selection; industry-specific LIMS.",
@@ -2098,7 +2098,7 @@ window.COMPETITOR_DATA = {
       },
       "funding": "Division of Genus plc (LSE: GNS); public-company balance sheet.",
       "scale": {
-        "revenue": "Not separately disclosed; part of Genus / ABS bovine genetics (Genus FY2025 GBP 672.8M consolidated). Genus plc upgraded FY2026 (year to 30 Jun 2026) adjusted pre-tax profit guidance to ~GBP98M on July 14, 2026, moderately ahead of consensus.",
+        "revenue": "Not separately disclosed; part of Genus / ABS bovine genetics. Genus plc FY2026 (year ended 30 Jun 2026) final results, released Sept 10, 2026: Group revenue £658.1M (-2%), adjusted PBT £100.2M (+35% YoY), adjusted EPS 110.3p (+35%), FCF £62M at 94% conversion, £60M share buyback launched; FY2027 guidance is for moderate profit growth. Standalone IVF/embryo volumes still not broken out.",
         "customers": "Global; sells in-vitro produced beef and dairy embryos at scale",
         "growth": "IVF embryo volume growing alongside the ABS sexed-semen line. ABS division delivered double-digit profit growth in H2 FY2026 despite softer dairy markets/weaker milk prices; overall Genus guidance upgraded on strong Asia (PIC) performance and China JV cash proceeds, reducing net leverage to 0.4x."
       },
@@ -2111,7 +2111,7 @@ window.COMPETITOR_DATA = {
       },
       "why": "Large, well-funded IVF competitor to Trans Ova, PEAK and the newly URUS-owned Vytelle. Previously only implied in the dashboard; ABS sells IVF embryos at a scale few independents match.",
       "confidence": "partial",
-      "confidence_note": "ABS IVF activity documented via Genus / ABS materials; standalone IVF financials still not broken out, but parent Genus FY2026 trading update (Jul 14, 2026) confirms ABS division profit growth.",
+      "confidence_note": "ABS IVF activity documented via Genus / ABS materials; standalone IVF financials still not broken out, but parent Genus FY2026 final results (Sept 10, 2026) confirm continued group-level profit growth. UPDATED Rev 12 (Oct 1, 2026): figures replace the prior Jul 14, 2026 trading-update reference (same source-access caveup as the `abs` entry - primary genusplc.com/RNS blocked by network egress this cycle, relying on secondary corroboration).",
       "urls": [
         {
           "label": "absglobal.com",
@@ -2145,7 +2145,7 @@ window.COMPETITOR_DATA = {
       },
       "why": "Underpins the equipment layer of commercial IVF and embryo transfer; competes with Trans Ova as both a service and a tooling provider, and is relevant as URUS integrates the newly acquired Vytelle.",
       "confidence": "partial",
-      "confidence_note": "Long-established firm; private, financials not disclosed. UPDATED Rev 11 (Sep 1, 2026): Oliver Kohlhaas succeeded Alain de Lambilly as CEO of IMV Technologies Group effective April 1, 2025 (de Lambilly departed for family reasons), confirmed via IMV's own news page and trade press. IMV also signed a 12-month exclusive partnership (announced Feb 2026) with ASX-listed Vitrafy Life Sciences to jointly commercialize cryopreservation technology for farm animals/aquaculture (IMV paying Vitrafy up to A$480K/month plus milestones), confirmed via Vitrafy's own ASX announcement.",
+      "confidence_note": "Long-established firm; private, financials not disclosed. UPDATED Rev 11 (Sep 1, 2026): Oliver Kohlhaas succeeded Alain de Lambilly as CEO of IMV Technologies Group effective April 1, 2025 (de Lambilly departed for family reasons), confirmed via IMV's own news page and trade press. IMV also signed a 12-month exclusive partnership (announced Jan 15, 2026, per Vitrafy's own ASX announcement - corrects the previously logged \"Feb 2026\" date) with ASX-listed Vitrafy Life Sciences to jointly commercialize cryopreservation technology for farm animals/aquaculture (IMV paying Vitrafy up to A$480K/month plus milestones), confirmed via Vitrafy's own ASX announcement. UPDATED Rev 12 (Oct 1, 2026): per Vitrafy's FY2026 H2/Q2 investor materials, the IMV partnership is live and generating ongoing monthly recurring revenue (contracted ~AUD 1M in animal-reproduction revenue across FY2026/FY2027) and described as \"accelerating\" - Vitrafy-side disclosure, no new IMV-side facts beyond the date correction.",
       "urls": [
         {
           "label": "imv-technologies.com",
@@ -2156,7 +2156,7 @@ window.COMPETITOR_DATA = {
     {
       "id": "red_angus",
       "name": "Red Angus Association of America",
-      "hq": "United States (Bismarck, ND)",
+      "hq": "United States (relocating from Commerce City, CO to Oklahoma City, OK area; temporary offices in Midwest City, OK as of Aug 2026)",
       "category": "beef",
       "threat": "high",
       "brands": {
@@ -2166,7 +2166,7 @@ window.COMPETITOR_DATA = {
       "scale": {
         "revenue": "Breed-association member dues + services",
         "customers": "Red Angus breed registry and commercial bull buyers",
-        "growth": "ProS Heifer Pregnancy and RanchPro tags are newer value-add"
+        "growth": "ProS Heifer Pregnancy and RanchPro tags are newer value-add 73rd National Red Angus Convention (Sept 15-18, 2026, Hershey PA) State of the Association recap: 104,054 cows on inventory (up from 101,288 prior year), 2,931 regular members, 1,435 junior members, 69,847 registrations."
       },
       "what": "Red Angus breed registry, national cattle evaluation (GE-EPDs via IGS), Red Angus Pro Cattle, ProS Heifer Pregnancy, RanchPro tags, Allied Access.",
       "ai": "IGS multi-breed genomic evaluations; feed efficiency EPD; carcass traits; calving-ease EPDs; heifer pregnancy index. New (July 8, 2026) methodology improving EPD accuracy for Angus-influenced cattle dual-registered with RAAA and the Canadian Angus Association.",
@@ -2177,7 +2177,7 @@ window.COMPETITOR_DATA = {
       },
       "why": "Dominant institutional competitor to Leachman's Red Angus line. Breed-association control of registry and national EPD pipelines gives RAAA structural advantages on seedstock marketing credibility. A June 2026 leadership build-out - permanent Director of Breed Improvement Larry Keenan (named June 3, 2026) plus new Co-Directors of Beef Supply & Market Development Troy Marshall (hired away from American Angus Association's commercial-industry-relations role) and Ashley McCoy - signals RAAA is investing more aggressively in commercial-market development and EPD credibility.",
       "confidence": "verified",
-      "confidence_note": "Breed association structurally documented.",
+      "confidence_note": "Breed association structurally documented. UPDATED Rev 12 (Oct 1, 2026): RAAA's board voted (Jun 2026) to relocate HQ from Commerce City, CO to the Oklahoma City, OK area, leasing temporary offices in Midwest City, OK as of Aug 2026 while searching for a permanent site (process could take up to ~2 years) - per High Plains Journal (Sept 4, 2026) and Western Livestock Journal.",
       "urls": [
         {
           "label": "redangus.org",
@@ -2198,10 +2198,10 @@ window.COMPETITOR_DATA = {
       "scale": {
         "revenue": "Member dues + AngusLink + AGI services",
         "customers": "Angus breed registry dominates US beef seedstock by volume",
-        "growth": "AngusLink verification expanding"
+        "growth": "AngusLink(R) enrollment is flat-to-softening YoY (attributed to lower video-sale consignments and market uncertainty), though June 2026 saw record enrollments and herd-count enrollment is flat vs. last year; AngusVerified(SM), a separate traceability/verification program, passed 1 million head enrolled since 2018. FY2026 (ends Sept 30) board reporting shows registrations up 7.1% and transfers up 1.5% through August, with potential ~330,000 registrations for the year; all entities projected to finish FY2026 with positive bottom lines, in line with budget."
       },
       "what": "Angus breed registry, national cattle evaluation, Pathfinder Program, BIR, MaternalPlus, AngusLink verification.",
-      "ai": "National EPD models with weekly genetic evaluations; genomic-enhanced EPDs; AngusLink value-add marketing.",
+      "ai": "National EPD models with weekly genetic evaluations; genomic-enhanced EPDs; AngusLink value-add marketing. Also offers Teat and Udder Structure EPDs and a Functional Longevity (FL) EPD (released June 6, 2025, developed with AGI) - maternally-focused tools not previously reflected here.",
       "moat": {
         "type": "Largest beef registry + AngusLink verification brand + MaternalPlus data",
         "switching_cost": "Very high (Angus brand premium at feeder/packer level)",
@@ -2209,7 +2209,7 @@ window.COMPETITOR_DATA = {
       },
       "why": "AngusLink verification and MaternalPlus are data-plus-brand moats no independent seedstock producer can match at Angus-breed scale.",
       "confidence": "verified",
-      "confidence_note": "Largest and best-documented beef breed association.",
+      "confidence_note": "Largest and best-documented beef breed association. UPDATED Rev 12 (Oct 1, 2026): scale.growth updated per the American Angus Association's own Sept 2026 Board Meeting Business summary (angus.org), distinguishing AngusLink (flat/softening) from AngusVerified (passed 1M head milestone); `ai` field updated to add the Teat/Udder Structure and Functional Longevity EPDs (2025 facts, predate the anchor but previously uncaptured).",
       "urls": [
         {
           "label": "angus.org",
@@ -2226,7 +2226,7 @@ window.COMPETITOR_DATA = {
       "brands": {
         "leachman": "P"
       },
-      "funding": "Owner-cooperative model.",
+      "funding": "Owner-cooperative model, reinforced by a formal strategic alliance with ABS Global (Genus plc): per ABS Global's own site, \"ABS supports ORIgen through guidance from our veterinarians and marketing opportunities with our representatives who serve as part of their outside sales force,\" and ORIgen serves as ABS Global's main western US semen-collection facility.",
       "scale": {
         "revenue": "Not disclosed (cooperative)",
         "customers": "Bull breeders across US beef belt",
@@ -2237,11 +2237,11 @@ window.COMPETITOR_DATA = {
       "moat": {
         "type": "Cooperative distribution sticky + breeder-to-breeder trust network",
         "switching_cost": "High (relationship-driven bull sales)",
-        "vulnerability": "Technology-forward Leachman indexes + data reach commercial buyers directly"
+        "vulnerability": "Technology-forward Leachman indexes + data reach commercial buyers directly; conversely, the ABS Global tie gives ORIgen institutional backing/distribution reach beyond a pure breeder cooperative, raising its effective threat profile versus Leachman"
       },
       "why": "Primary distribution rival to Leachman for bull breeders placing semen into broader commercial beef market. Owner-cooperative model is sticky and difficult to disintermediate.",
       "confidence": "partial",
-      "confidence_note": "Cooperative structure referenced in trade press; scale not quantified publicly.",
+      "confidence_note": "Cooperative structure referenced in trade press; scale not quantified publicly. UPDATED Rev 12 (Oct 1, 2026): the long-open lead on a formal ABS Global commercial relationship is now confirmed via ABS Global's own site (absglobal.com/origen-visit/) and corroborated by origenbeef.org - veterinary/health support plus outside-sales-force marketing support from ABS Global, with ORIgen functioning as ABS Global's primary western US semen-collection facility. No date found for when the alliance began (appears long-standing, not a 2026 event). Financial scale remains undisclosed.",
       "urls": [
         {
           "label": "origenbeef.org",
@@ -2262,7 +2262,7 @@ window.COMPETITOR_DATA = {
       "scale": {
         "revenue": "Not disclosed",
         "customers": "Angus seedstock national reach",
-        "growth": "Established multi-decade brand; recovering from a Feb 17, 2026 wildfire (Ranger Road Fire) that burned ~35,000 acres and killed an estimated 200-227 head of cattle (~$2.3M in losses per Kansas Livestock Association). Despite this, set a world-record $2.1M sire sale (G A R Market Maker, sold May 4, 2026) and has a ~1,150-head fall production sale scheduled Sept 28, 2026."
+        "growth": "Established multi-decade brand; recovering from a Feb 17, 2026 wildfire (Ranger Road Fire) that burned ~35,000 acres and killed an estimated 200-227 head of cattle (~$2.3M in losses per Kansas Livestock Association). Despite this, set a world-record $2.1M sire sale (G A R Market Maker, sold May 4, 2026) and held its Fall Production Sale as planned on Sept 28, 2026 in Ashland, KS: 1,045 lots sold for $9,546,497 total, including 306 Angus bulls averaging $17,003, 71 Angus bred cows averaging $11,633, 58 Angus bred heifers averaging $9,396, 594 commercial bred heifers averaging $4,870, and 16 commercial bred cows averaging $4,993 - confirming seedstock demand held up without material erosion after the wildfire. A 24th Annual \"Profit Proven\" Gardiner-Influenced Commercial Angus Female Sale is scheduled Nov 23, 2026."
       },
       "what": "Registered Black Angus seedstock, production sales, female marketing, embryo transfer, in-house IVF.",
       "ai": "Limited public AI; uses third-party genomic services (Zoetis, Neogen).",
@@ -2325,7 +2325,7 @@ window.COMPETITOR_DATA = {
       "funding": "Publicly traded (Nasdaq: ICCC).",
       "scale": {
         "revenue": "$27.6M FY2025 product sales (+4.3% YoY); First Defense alone ~$27.8M trailing-twelve-month Sept 2025. Q1 2026 product sales $10.4M (+28.4% YoY, record quarter); Q2 2026 product sales $7.2M (+11.5% YoY); H1 2026 total product sales $17.5M (+20.9% YoY)",
-        "customers": "#1 US scours-prevention rank (2025 Hoard's Dairyman Continuing Market Study); 29% US scours-prevention spend share",
+        "customers": "#1 US scours-prevention rank (2025 Hoard's Dairyman Continuing Market Study); 29% US scours-prevention spend share; separately, the Aug 13, 2026 Q2 2026 earnings release's Business Update states ImmuCell's share of U.S. calves receiving a scour biological reached 19% in Q2 2026 (a narrower, distinct metric from the 29% scours-prevention spend share above).",
         "growth": "Increased First Defense field sales 50%; expanded manufacturing to 4.6M units; Q1 2026 product sales $10.4M (+28.4% YoY), net income $1.9M, gross margin 45%, operating cash flow $3.57M (more than doubled YoY). Q2 2026: Tri-Shield First Defense sales +8.3% to $4.9M, domestic sales +27.7% but international -38.9%. May 8, 2026: settled all claims with former Re-Tain contract manufacturer Norbrook Laboratories for a $2.0M payment, redirected into colostrum-plant capacity expansion. Q2 2026 (quarter ended June 30, 2026) unaudited results released Aug 13, 2026: net income $1.8M, EPS $0.20 (beat consensus estimate of $0.05), gross margin 34% (down from Q1's 45%, reflecting low manufacturing volumes and absorbed costs from the discontinued Re-Tain development program), cash grew to $8.9M (from $3.8M at 12/31/2025), net working capital ~$16.6M (from $13.0M); the $2.0M Norbrook Re-Tain settlement was recognized in this quarter's results, boosting reported net income."
       },
       "what": "First Defense antibody-based oral boluses and gel for newborn calves. Tri-Shield formulation covers E. coli, coronavirus, and Clostridium perfringens.",
@@ -2337,7 +2337,7 @@ window.COMPETITOR_DATA = {
       },
       "why": "The single most direct substitute for Lifeline colostrum replacer in the US commercial market. USDA-licensed specific-antibody dose is an FDA-class story SCCL cannot match on the regulatory framing, even though Lifeline's whole-colostrum composition is arguably broader. Strategic focus narrowed to First Defense after Dec 23, 2025 FDA Incomplete Letter on Re-Tain NADA; ImmuCell is now a pure First Defense company. This is the competitor SCCL must beat on published head-to-head calf outcome trials.",
       "confidence": "verified",
-      "confidence_note": "Nasdaq listing provides audited financials; Re-Tain FDA letter publicly disclosed. UPDATED Rev 9 (Aug 14, 2026): Q2 2026 (quarter ended June 30, 2026) unaudited results released via GlobeNewswire press release and SEC 8-K exhibit on Aug 13, 2026, confirming the previously-noted preliminary Q2 sales figures and adding net income/EPS/cash-position detail. UPDATED Rev 11 (Sep 1, 2026): noting a leadership transition not previously logged in this entry - Michael Brigham was succeeded as CEO by Olivier te Boekhorst (announced Sept 29, 2025 via GlobeNewswire, effective Nov 1, 2025); te Boekhorst remains CEO through mid-2026 per Form 4 filings. Board additions: Kathy Turner (eff. Apr 1, 2026), Drs. Gilles Guillemette and Anthony DiMarco (eff. Apr 15, 2026).",
+      "confidence_note": "Nasdaq listing provides audited financials; Re-Tain FDA letter publicly disclosed. UPDATED Rev 9 (Aug 14, 2026): Q2 2026 (quarter ended June 30, 2026) unaudited results released via GlobeNewswire press release and SEC 8-K exhibit on Aug 13, 2026, confirming the previously-noted preliminary Q2 sales figures and adding net income/EPS/cash-position detail. UPDATED Rev 11 (Sep 1, 2026): noting a leadership transition not previously logged in this entry - Michael Brigham was succeeded as CEO by Olivier te Boekhorst (announced Sept 29, 2025 via GlobeNewswire, effective Nov 1, 2025); te Boekhorst remains CEO through mid-2026 per Form 4 filings. Board additions: Kathy Turner (eff. Apr 1, 2026), Drs. Gilles Guillemette and Anthony DiMarco (eff. Apr 15, 2026). UPDATED Rev 12 (Oct 1, 2026): added the 19% Q2 2026 scour-biological calf-share metric from the same Aug 13, 2026 GlobeNewswire release already cited (Tri-Shield remained the primary producer-level growth driver; Dual-Force had higher sales to distribution; Functional Feed line continued gaining traction). No Q3 2026 (quarter ended Sep 30, 2026) results announced yet as of Oct 1, 2026 - consistent with ImmuCell's ~6-week post-quarter reporting pattern (next release expected mid-November 2026).",
       "urls": [
         {
           "label": "immucell.com",
@@ -2366,9 +2366,9 @@ window.COMPETITOR_DATA = {
       "brands": {
         "sccl": "P"
       },
-      "funding": "Private; Butterfly Equity portfolio (acquired 2023); rebranded Actus Nutrition in 2024; ~$1.5B company-wide revenue. June 2, 2026: strategic partnership announced with dairy cooperative Darigold - Actus is purchasing and operating Darigold's milk-protein plant in Jerome, ID and securing a long-term whey-supply agreement from Darigold's Sunnyside, WA facility; financial terms undisclosed.",
+      "funding": "Private; Butterfly Equity portfolio (acquired 2023); rebranded Actus Nutrition in 2024; ~$1.5B company-wide revenue. June 2, 2026: strategic partnership announced with dairy cooperative Darigold - Actus is purchasing and operating Darigold's milk-protein plant in Jerome, ID and securing a long-term whey-supply agreement from Darigold's Sunnyside, WA facility; financial terms undisclosed. Revenue reportedly reached ~$2.1B, up 32% YoY, per Minneapolis/St. Paul Business Journal Minnesota Manufacturing Awards coverage (~Jul 2026) and corroborated by Hoodline (Jul 2026) [company claim, unverified - awards-feature figure, not an audited filing; Actus is PE-owned/private with no SEC disclosure]. Aug 13, 2026: completed a major expansion at its Fond du Lac, WI plant, adding 40M lbs/year of whey-powder processing capacity (Cheese Reporter, Aug 13, 2026).",
       "scale": {
-        "revenue": "~$1.5B company-wide revenue (Actus Nutrition); calf-nutrition division not separately broken out",
+        "revenue": "~$2.1B company-wide revenue (Actus Nutrition, up 32% YoY per 2026 awards-feature coverage) [company claim, unverified]; calf-nutrition division not separately broken out",
         "customers": "Dealer + cooperative channels across US",
         "growth": "Bundled calf-nutrition economics drive share-of-shelf"
       },
@@ -2566,7 +2566,7 @@ window.COMPETITOR_DATA = {
       "name": "Accelerated Ag Solutions",
       "category": "beef",
       "relevance": "Formerly tracked as a feedlot consulting / animal-health-protocol / data-analytics competitor upstream of Leachman's bull and heifer sales (brands: Leachman P).",
-      "why_parked": "Moved out of active tracking at Rev 11 (Sep 1, 2026) after six consecutive monthly research cycles (Rev 6 through Rev 11, ~2.5+ months) found the listed domain acceleratedags.com failing to resolve (DNS ENOTFOUND) every time, plus a total absence of any independent footprint (no LinkedIn, no directory listing, no news coverage, no evidence of rebrand, acquisition, or shutdown) under the exact name or plausible variants. Every automated research channel available (broad web search, name-variation search, LinkedIn/registry-style search; archive.org/Wayback Machine was categorically blocked by network egress policy throughout) was exhausted with an identical negative result each cycle. This is very likely a defunct or dissolved entity, but that has not been definitively confirmed - moved here rather than deleted outright, per the dataset convention of not discarding history without a documented reason.",
+      "why_parked": "Moved out of active tracking at Rev 11 (Sep 1, 2026) after what is now seven consecutive monthly research cycles (Rev 6 through Rev 12, ~3+ months) found the listed domain acceleratedags.com failing to resolve (DNS ENOTFOUND) every time, plus a total absence of any independent footprint (no LinkedIn, no directory listing, no news coverage, no evidence of rebrand, acquisition, or shutdown) under the exact name or plausible variants. Every automated research channel available (broad web search, name-variation search, LinkedIn/registry-style search; archive.org/Wayback Machine was categorically blocked by network egress policy throughout) was exhausted with an identical negative result each cycle. This is very likely a defunct or dissolved entity, but that has not been definitively confirmed - moved here rather than deleted outright, per the dataset convention of not discarding history without a documented reason. Rev 12 (Oct 1, 2026) re-check: acceleratedags.com again fails to resolve (ENOTFOUND on A, NS, MX, and www records); broad search for the exact name and plausible variants again found zero footprint (only unrelated similarly-named entities: Accelerated Agriculture Inc. (Canada), Accelerated Growth Solutions LLC, and Accelerated Ag Technologies/PowerPollen - none a plausible match). A state business-registry lookup remains the one check not yet performed by any automated research pass (no registry API reachable from this environment) - trigger_to_promote still not met.",
       "trigger_to_promote": "A human-performed state business-registry lookup or direct outreach confirms Accelerated Ag Solutions is still an operating entity (under this name, a rebrand, or new domain) with an active feedlot-consulting/beef-genetics-relevant business - at which point it should be reinstated to `competitors` with corrected contact/domain info."
     }
   ],
@@ -2774,6 +2774,6 @@ window.COMPETITOR_DATA = {
     "AA Co + University of Queensland + MLA 'Digital Twin' beef breeding project: first demonstration of a genomic simulation digital twin in commercial beef breeding (AA Co Wagyu herd, polled selection). If MLA productizes this or UQ spins it out, Leachman and Trans Ova need a direct response within the same cycle.",
     "SimHerd adoption curve outside Northern Europe: any co-op or processor licensing SimHerd at scale creates the first commercial digital-twin decision layer URUS does not own.",
     "'Genomic digital twin' as a category: watch for Zoetis, Genus/ABS, VikingGenetics, or Semex announcing a branded digital-twin product that fuses sensor data with genomic simulation for breeding decisions. Whichever major announces first will set the category frame.",
-    "Zoetis-Neogen genomics integration: the $160M acquisition of Neogen's GeneSeek/Igenity business (announced March 2026) remains contested and delayed - Australia's ACCC Phase 2 in-depth review (referred Jul 17, 2026) now has a determination due by Nov 27, 2026 per the ACCC's own merger register, and New Zealand's Commerce Commission decision remains targeted ~Sept 15, 2026 (cross-submissions closed Aug 18, 2026); Neogen's own FY2026 10-K now targets a close \"by the end of the first half of fiscal year 2027\" (~Nov 2026) rather than calendar H2 2026. Neither regulator has ruled as of Sep 1, 2026. Monitor both decisions and for pricing/bundling changes once (if) Zoetis controls Igenity."
+    "Zoetis-Neogen genomics integration: the $160M acquisition of Neogen's GeneSeek/Igenity business (announced March 2026) remains contested and delayed - Australia's ACCC Phase 2 in-depth review (referred Jul 17, 2026) now has a determination due by Nov 27, 2026 per the ACCC's own merger register, and New Zealand's Commerce Commission's ~Sept 15, 2026 target decision date (cross-submissions closed Aug 18, 2026) has now passed with no public decision found as of Oct 1, 2026 (comcom.govt.nz unreachable this cycle - status unconfirmed, not necessarily resolved); Neogen's own FY2026 10-K now targets a close \"by the end of the first half of fiscal year 2027\" (~Nov 2026) rather than calendar H2 2026. Neither regulator has issued a public ruling as of Oct 1, 2026. Monitor both decisions and for pricing/bundling changes once (if) Zoetis controls Igenity."
   ]
 };
